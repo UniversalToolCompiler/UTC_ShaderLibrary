@@ -11,7 +11,7 @@
 	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/9cd27b99-03e2-43b7-a853-45d168237ce7",
 	"FabURL": "com.epicgames.launcher://ue/Fab/product/9cd27b99-03e2-43b7-a853-45d168237ce7",
 	"SupportURL": "https://x.com/UTCompiler",
-	"EngineVersion": "5.8.0",
+	"EngineVersion": "5.9.0",
 	"CanContainContent": true,
 	"Installed": true,
 	"Modules": [
